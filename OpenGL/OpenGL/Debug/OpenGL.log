@@ -1,2 +1,11 @@
-﻿  Example6.cpp
-  OpenGL.vcxproj -> C:\Users\teamo\Desktop\xd\OpenGL\OpenGL\Debug\OpenGL.exe
+﻿  Example7.cpp
+C:\Users\Maria\Desktop\OpenGL-master\OpenGL\OpenGL\Example7.cpp(207,19): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\Maria\Desktop\OpenGL-master\OpenGL\OpenGL\Example7.cpp(212,25): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\Maria\Desktop\OpenGL-master\OpenGL\OpenGL\Example7.cpp(254,20): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\Maria\Desktop\OpenGL-master\OpenGL\OpenGL\Example7.cpp(255,20): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\Maria\Desktop\OpenGL-master\OpenGL\OpenGL\Example7.cpp(263,26): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\Maria\Desktop\OpenGL-master\OpenGL\OpenGL\Example7.cpp(264,26): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\Maria\Desktop\OpenGL-master\OpenGL\OpenGL\Example7.cpp(428,103): warning C4244: 'argumento': conversión de 'float' a 'GLsizei'; posible pérdida de datos
+  OpenGL.cpp
+  Generando código...
+  OpenGL.vcxproj -> C:\Users\Maria\Desktop\OpenGL-master\OpenGL\Debug\OpenGL.exe
