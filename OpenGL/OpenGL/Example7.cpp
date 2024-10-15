@@ -1,7 +1,10 @@
 #include "Example7.h"
 #include "IncludeGL.h"
 #include <iostream>
+<<<<<<< HEAD
 #include "Vector3.h"  
+=======
+>>>>>>> 673cbe9684ff3c4e18ddef8e82b489964fe19e98
 Example7::Example7()
 {
 
@@ -22,16 +25,33 @@ void Example7::Render()
 
 
     DrawQuad2();
+<<<<<<< HEAD
 
 
 
     
+=======
+    
+
+
+
+
+
+
+   
+
+
+>>>>>>> 673cbe9684ff3c4e18ddef8e82b489964fe19e98
 }
 void Example7::DrawCube2() 
 {
    glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
 
+<<<<<<< HEAD
 
+=======
+   // Define vertices of the cube
+>>>>>>> 673cbe9684ff3c4e18ddef8e82b489964fe19e98
    GLfloat vertices[] = {
        // Front face
        -0.5f, -0.5f,  0.5f,

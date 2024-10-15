@@ -1,2 +1,9 @@
+<<<<<<< HEAD
 ﻿  OpenGL.cpp
   OpenGL.vcxproj -> C:\Users\Maria\Desktop\OpenGl\OpenGL\Debug\OpenGL.exe
+=======
+﻿  Example7.cpp
+  OpenGL.cpp
+  Generando código...
+  OpenGL.vcxproj -> C:\Users\teamo\Desktop\a\OpenGL\OpenGL\Debug\OpenGL.exe
+>>>>>>> 673cbe9684ff3c4e18ddef8e82b489964fe19e98
